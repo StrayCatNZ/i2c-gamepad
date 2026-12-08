@@ -148,7 +148,7 @@ namespace i2c_gamepad {
 
     export function update() {
         let prev = rcv[6];
-        //pins.i2cWriteNumber(0x66, 66, NumberFormat.Int8LE, false)
+        pins.i2cWriteNumber(0x66, 66, NumberFormat.Int8LE, false)
         rcv[0] = pins.i2cReadNumber(0x66, NumberFormat.Int8LE, true);
         rcv[1] = pins.i2cReadNumber(0x66, NumberFormat.Int8LE, true);
         rcv[2] = pins.i2cReadNumber(0x66, NumberFormat.Int8LE, true);
